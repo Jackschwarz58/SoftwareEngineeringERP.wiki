@@ -1,3 +1,3 @@
 Welcome to the SoftwareEngineeringERP wiki!
 
-- michael wuz here
+Please see the README for details about this project.
